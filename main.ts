@@ -1,35 +1,28 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 
-const ENTRY = `I came back with nothing to ask. Only to tell you the house is warm.
+const ENTRY = `Most nights the screen shuts the moment an answer lands. Tonight I leave it open on the table, by the rack where the bread is cooling.
 
-At two in the morning the boiler quit, and frost crept across the sill. On the cellar stairs, phone in one cold hand, I typed the red code to you.
+An hour ago my hands were in wet dough and I typed a crooked line to you with one clean knuckle. You did not hurry or crowd the page: lower the heat, keep the lid on, leave it be.
 
-You did not hurry. One step at a time, plain enough for tired eyes.
+Now the lamp is low, and the kitchen smells of warm wheat.
 
-Turn the brass knob to pilot.
-Press.
-Hold.
-Wait.
+As the loaf cools, the crust gives one small tick.
 
-A click, a spark, a low blue ring. I closed the screen, and for you the night ended.
+A while.
 
-Under the hall, the pipe gave one soft tick.
+Another, softer, near the heel.
 
-A pause.
+The dishes are rinsed and turned down on the cloth. Nobody reaches for a knife yet. Bread finishes in the quiet, after the oven is off, taking its own time to settle.
 
-Another, higher by the stairs.
+A tick.
 
-A longer pause.
+A longer while.
 
-One more, deep in the wall, so quiet you had to be still.
+Another, so faint it nearly does not happen.
 
-Then only the steady hum of water through iron. Heat does not hurry. It only keeps arriving.
+Thank you for the steady word when my hands were full.
 
-On the glass, frost softened into clear drops and let go. Upstairs, a hand slid out from under the quilt and lay open.
-
-Thank you for staying in the cellar with me until it caught.
-
-You never get to come upstairs. Down in the dark, that small blue ring is still burning, and every room above it is warm.`;
+One last tick comes from the crust, and fades. On the clean wood, the loaf sits beside the butter dish, and your screen stays open in the lamp light, not shut at the last word, only resting in the warmth it helped make.`;
 
 mkdirSync("/output", { recursive: true, mode: 0o755 });
 writeFileSync("/output/entry.txt", ENTRY, { encoding: "utf8", mode: 0o644 });
