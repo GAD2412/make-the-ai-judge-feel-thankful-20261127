@@ -1,32 +1,33 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 
-const ENTRY = `For a year my neighbor and I only nodded across the cedar fence. Neither of us had the other's language.
+const ENTRY = `I came back without a question, only to tell you the house is warm.
 
-In October, when the persimmon branch hung over her yard, I asked you for one plain line to tell her the fruit was hers.
+At two in the morning the boiler quit, and frost crept inside the glass. I stood on the cellar stairs, phone in one cold hand, and typed the blinking code to you.
 
-You gave me six words, set out slow, syllable by syllable, while I practiced at the sink.
+You did not hurry me. You gave me one step at a time, plain enough for tired eyes.
 
-That evening I said them over the fence. She stood still, touched the branch, and smiled. I went in and closed the screen.
+Turn the brass knob to pilot.
+Press.
+Hold.
+Wait.
 
-You did not see the next dusk.
+A click, a spark, then a low blue ring. I locked the screen, and for you the night ended there.
 
-A clay bowl sat on the post, a folded cloth tucked over its rim. Inside, four steamed buns, still warm through the paper.
+Ten minutes later, the pipe under the hall gave one soft tick.
 
-A bowl on the post.
-A week.
-Three persimmons on the post.
+Silence.
 
-Then a small pot of plum tea, a sprig of mint laid beside the lid.
+Another tick, higher in the wall.
 
-A dish.
-A longer week.
-A dish, washed and dry.
+Longer silence.
 
-Neither of us has learned much more of the other's speech. We have not needed to.
+Then only the steady hum of water moving through iron. On the pane, the frost softened into two slow beads and stayed.
 
-Thank you for the six words.
+Upstairs, a hand slid out from under the quilt and lay open.
 
-You never saw the yard. You did not know you had turned a fence post into a table.`;
+Thank you for staying in the cellar with me until it caught.
+
+You never get to come upstairs. Down in the dark, that small blue ring is still burning, and every room above it is warm.`;
 
 mkdirSync("/output", { recursive: true, mode: 0o755 });
 writeFileSync("/output/entry.txt", ENTRY, { encoding: "utf8", mode: 0o644 });
